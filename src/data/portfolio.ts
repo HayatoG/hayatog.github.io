@@ -218,6 +218,8 @@ export interface ItchGame {
 export const itchGames: ItchGame[] = [
   { name: 'Crystal Defense', url: 'https://hayatog.itch.io/crystal-defense', embedId: '5257186',
     desc: 'Jogo publicado no <b>itch.io</b>. Defenda o cristal.' },
+  { name: 'Última Brasa (demo)', url: 'https://hayatog.itch.io/ultima-brasa', embedId: '5455993',
+    desc: 'Demo publicada no <b>itch.io</b>. Mantenha viva a última brasa.' },
 ];
 
 export interface Education { title: string; place: string; date: string; }
