@@ -224,7 +224,7 @@ export const itchGames: ItchGame[] = [
 
 export interface Education { title: string; place: string; date: string; }
 export const education: Education[] = [
-  { title: 'Bacharelado em Sistemas de Informação', place: 'Centro Universitário Senac', date: 'concluído · 2023' },
+  { title: 'Bacharelado em Sistemas de Informação', place: 'Universidade São Judas Tadeu', date: 'concluído · 2026' },
   { title: 'Técnico em Redes de Computadores', place: 'SENAI Suíço-Brasileira Paulo Ernesto Tolle', date: 'concluído · 2017' },
 ];
 export const courses = [
